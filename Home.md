@@ -6,7 +6,4 @@ Z is about zombies. Not because I like zombies, but they have simplest path-find
 
 Here I store information _**"how I want things to be"**_ but not _"how the things at the current moment"_.
 
-## Table of Contents
-* [Overview](Overview)
-* [Main Menu](Main-Menu)
-  * [Options](./Main-Menu:-Options)
+:white_check_mark: will be used to mark in wiki features that implemented
