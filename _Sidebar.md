@@ -3,4 +3,4 @@
 * [Main Menu](./Main-Menu)
   * [Options](./Main-Menu:-Options)
 * [Action phase](./Action-phase)
-* [Overview](./Game-features)
+* [Game features](./Game-features)
