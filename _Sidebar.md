@@ -4,3 +4,4 @@
   * [Options](./Main-Menu:-Options)
 * [Action phase](./Action-phase)
 * [Game features](./Game-features)
+* [Items](./Items)
