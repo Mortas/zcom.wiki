@@ -22,8 +22,5 @@ Or even better - **computer terminal** or **tablet**, leading to the list of sav
 ### Options
 Some **electric device**, or bag with instruments as an entrance-point for options.
 
-#### List of options
-:soon: TBD
-
 ### Exit to Desktop
 The **bed** could be a object, clicking on which the game will be closed.
