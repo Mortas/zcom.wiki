@@ -1,3 +1,18 @@
+Features are in the alphabetical order (not by importance).
+
+## Crafting
+This is huge feature for implementation, but it's a must-have for every post-ap game.
+
+In a simple way it was in X-Com - technology and manufacturing trees. More complicated design is on Fallout4, where almost every item could be "uncrafted" for some materials. In this case garbage become useful.
+
+#### Crafting params
+- humans * hours to craft 1 item;
+- required item(s);
+- required skill(s);
+- number of helpers (i.e. for big items); ❓ 
+
+Add set of items to increase crafting speed, or increase some skill(s) (as in Fallout 3,4).
+
 ## Day/Night changing
 Depending on the game time, implement Night "mode" that affects squad, enemies and NPC params.
 
